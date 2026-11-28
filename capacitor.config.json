@@ -1,0 +1,9 @@
+{
+  "appId": "com.diarioglicemia.app",
+  "appName": "Meu Diário de Glicemia",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

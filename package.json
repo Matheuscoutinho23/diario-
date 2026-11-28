@@ -1,0 +1,17 @@
+{
+  "name": "meu-diario-glicemia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Diário pessoal de glicemia para Android",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
